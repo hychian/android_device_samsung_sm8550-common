@@ -76,3 +76,6 @@ type vendor_sysfs_backlight_writable, fs_type, sysfs_type;
 
 # night_dim
 type vendor_sysfs_nightdim, sysfs_type, fs_type;
+
+# S Pen
+type spen_efs_file, file_type;
