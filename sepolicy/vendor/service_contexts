@@ -23,3 +23,4 @@ vendor.samsung.hardware.radio.sim.ISehRadioSim/slot2                u:object_r:h
 
 # S Pen HAL
 vendor.samsung.hardware.spen.ISPen/default                          u:object_r:hal_samsung_spen_service:s0
+vendor.samsung.hardware.audio.ISecAudioHal/default      u:object_r:hal_audio_service:s0
