@@ -45,7 +45,7 @@ blob_fixups: blob_fixups_user_type = {
         .add_needed('android.hardware.security.rkp-V3-ndk.so')
         .replace_needed('libcrypto.so', 'libcrypto-v33.so')
         .replace_needed('libcppbor_external.so', 'libcppbor.so'),
-    # X810XXS6EZI2: android::base::Trim(const std::string&) ya no está en libbase
+    # X810XXS6EZI2 skeymint libs need android::base::Trim(const std::string&), which libbase no longer exports
     ('vendor/lib64/libskeymint10device.so', 'vendor/lib64/libskeymint_cli.so'): blob_fixup()
         .add_needed('android.hardware.security.rkp-V3-ndk.so')
         .add_needed('libbase_shim.so')
